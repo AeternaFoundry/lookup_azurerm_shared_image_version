@@ -9,6 +9,8 @@ Required:
 Optional:
     - sort_versions_by_semver
     - tags
+    - timeouts (block):
+        - read (optional)
 EOT
 
   type = map(object({
@@ -18,6 +20,9 @@ EOT
     resource_group_name     = string
     sort_versions_by_semver = optional(bool)
     tags                    = optional(map(string))
+    timeouts = optional(object({
+      read = optional(string)
+    }))
   }))
   validation {
     condition = alltrue([
