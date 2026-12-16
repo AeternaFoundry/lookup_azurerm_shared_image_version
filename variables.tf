@@ -30,7 +30,7 @@ EOT
         (contains(["latest", "recent"], v.name)) || (can(regex("^([0-9]{1,10}\\.[0-9]{1,10}\\.[0-9]{1,10})$", v.name)))
       )
     ])
-    error_message = "any of: must be one of: latest, recent; expected to be in the format `1.2.3`, `latest`, or `recent`"
+    error_message = "any of: must be one of: \"latest\", \"recent\"; expected to be in the format `1.2.3`, `latest`, or `recent`"
   }
   validation {
     condition = alltrue([
